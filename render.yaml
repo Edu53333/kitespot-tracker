@@ -1,0 +1,10 @@
+﻿services:
+  - type: web
+    name: kitespot-tracker
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    envVars:
+      - key: PYTHONUTF8
+        value: '1'
+    autoDeploy: true
+
